@@ -1,0 +1,9 @@
+split,mode,task_id,scene,success,path_m,illegal_outputs,blocked_actions,invalid_actions,model_calls,early_stop,termination,rounds,final_distance_m,triggers,repeat3
+development,event,eb-base-09,FloorPlan20,1,2.999999910593072,0,1,1,12,0,stop,18,0.8295984811954592,1,0
+development,event,eb-base-18,FloorPlan29,1,2.7499999552965773,0,1,1,10,0,stop,17,0.7489465708268638,1,0
+development,event,eb-base-00-reverse-view,FloorPlan11,1,5.750000119209318,0,2,2,24,0,stop,30,0.8382239964089396,2,0
+development,event,eb-base-02-reverse-view,FloorPlan13,1,2.25,0,0,0,9,0,stop,13,0.9066290023511556,0,0
+development,event,eb-base-01,FloorPlan12,1,2.4999999701976816,0,1,1,10,0,stop,14,0.7468473917051821,1,0
+development,event,eb-base-03,FloorPlan14,1,5.249999955296551,0,3,3,16,0,stop,29,0.705706548855342,3,0
+development,event,eb-base-04,FloorPlan15,1,2.2500001192092896,0,0,0,7,0,stop,10,0.8143107865825717,0,0
+development,event,eb-base-05,FloorPlan16,1,2.249999985098853,0,0,0,8,0,stop,11,0.8450449038968303,0,0

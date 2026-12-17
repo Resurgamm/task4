@@ -1,0 +1,11 @@
+split,mode,tasks,mean_path,success,invalid_actions,blocked_actions,model_calls,early_stop,triggers,repeat3
+development,dense,8,3.281,8,8,8,144,0,8,0
+formal-30,dense,24,2.385,16,24,24,346,7,26,6
+development,dense_off,8,2.063,3,96,96,177,1,0,0
+formal-30,dense_off,24,1.552,9,313,313,496,3,0,0
+development,event,8,3.25,8,8,8,96,0,8,0
+formal-30,event,24,2.406,16,25,25,234,6,27,6
+development,off,8,2.063,3,104,104,61,0,0,0
+formal-30,off,24,1.542,7,340,340,130,3,0,0
+development,periodic,8,3.156,6,20,20,91,0,33,7
+formal-30,periodic,24,2.333,15,62,62,224,5,83,17
